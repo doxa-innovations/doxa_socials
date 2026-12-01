@@ -21,7 +21,7 @@ ENV NODE_ENV=production \
 # Pick up Alpine security fixes newer than the base image. The standalone
 # server needs only node, so npm/corepack (and their bundled tar, sigstore,
 # ...) are removed from the runtime image.
-RUN apk upgrade --no-cache \
+RUN echo 'Alpine packages of 2026-12-02' && apk upgrade --no-cache \
     && rm -rf /usr/local/lib/node_modules/npm /usr/local/lib/node_modules/corepack \
        /usr/local/bin/npm /usr/local/bin/npx /usr/local/bin/corepack \
     && addgroup --system --gid 1001 nodejs \
