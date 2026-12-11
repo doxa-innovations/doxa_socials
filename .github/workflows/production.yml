@@ -29,4 +29,3 @@ jobs:
       environment: production
       image: ghcr.io/doxa-innovations/doxa-socials
       use_infisical: false
-      pre_build_command: npm install --package-lock-only --ignore-scripts
