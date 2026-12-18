@@ -5,12 +5,12 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: '#7851A9',
-        secondary: '#b277d3',
-        accent: '#19003a',
+        primary: 'var(--ink)',
+        secondary: 'var(--muted)',
+        accent: 'var(--ink)',
       },
       fontFamily: {
-        sans: ['Georama', 'system-ui', 'sans-serif'],
+        sans: ['var(--geist)', 'system-ui', 'sans-serif'],
       },
     },
   },

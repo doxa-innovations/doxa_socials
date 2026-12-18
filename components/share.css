@@ -1,0 +1,23 @@
+dialog.panel { color: var(--ink); padding: 20px 24px; margin: auto; width: min(440px,100% - 28px); overscroll-behavior: contain; max-height: 90dvh; text-align: left }
+dialog::backdrop { background: #10101066; backdrop-filter: blur(5px) }
+dialog[open] { animation: enter .22s var(--out) }
+body:has(dialog[open]) { overflow: hidden }
+.dialog-head,.share-actions { display: flex; gap: 10px; justify-content: space-between; align-items: center }
+.dialog-head h2 { font-size: 24px }
+.share img { border: 1px solid var(--line); border-radius: 14px; margin: 16px auto 24px; width: min(240px,100%); height: auto }
+.share p { text-align: center; min-height: 22px; font-size: 14px; margin-top: 10px }
+.share-actions { margin-top: 14px; flex-wrap: wrap }
+.share-actions>* { flex: auto }
+dialog.picker { width: min(550px,100% - 28px); height: min(630px,88dvh); padding-top: 0; scroll-padding-top: 190px }
+.picker-top { position: sticky; top: 0; padding: 14px 0 10px; background: var(--surface); z-index: 1 }
+.picker-top p { font-size: 14px }
+.paging,.paging>div { display: flex; justify-content: space-between; align-items: center; gap: 6px; min-height: 44px }
+.paging button:disabled { opacity: .45; cursor: default }
+.find-platform { display: flex; align-items: center; position: relative; margin-top: 12px }
+.find-platform svg { position: absolute; left: 12px }
+.find-platform input { padding-left: 42px }
+.picker-results { display: grid; grid-template-columns: repeat(auto-fill,minmax(min(100%,200px),1fr)); gap: 6px; padding: 4px }
+.picker-results>* { display: flex; align-items: center; gap: 11px; padding: 13px 10px; font-size: 15px; text-align: left; font-weight: 540 }
+.picker-results button { background: var(--paper); border-radius: 12px; border: 1px solid var(--line) }
+.picker-results button:hover { border-color: var(--ink) }
+.picker-results button svg:last-child { margin-left: auto }

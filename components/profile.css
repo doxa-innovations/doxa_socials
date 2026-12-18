@@ -1,0 +1,34 @@
+.profile { text-align: center; min-width: 0 }
+.portrait { display: inline-grid; position: relative; place-items: center; border-radius: 50%; overflow: hidden; vertical-align: middle; width: 104px; aspect-ratio: 1; background: linear-gradient(145deg,#4c4c4c,#171717); color: #fafafa; box-shadow: 0 0 0 4px var(--surface), 0 0 0 5px var(--line), var(--lift); font-weight: 560; font-size: 34px; letter-spacing: -.055em; flex: none }
+.portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover }
+.profile :is(h1,h3) { margin: 22px auto 30px; font-size: 32px; overflow-wrap: anywhere }
+.destinations { display: grid; gap: 11px }
+.destinations>:is(a,button,div) { display: flex; align-items: center; gap: 18px; padding: 16px 22px; text-align: left; background: var(--surface); border: 1px solid var(--line); border-radius: 19px; box-shadow: 0 3px 6px #15151504, 0 1px 1px #15151506; transition: transform .21s var(--out); min-width: 0; content-visibility: auto; contain-intrinsic-size: auto 46px }
+.destinations span { flex: 1; min-width: 0 }
+.destinations strong,.destinations small { display: block; white-space: nowrap; text-overflow: ellipsis; overflow: hidden }
+.destinations strong { font-weight: 600; font-size: 16px; letter-spacing: -.02em }
+.destinations small { color: var(--muted); font-size: 14px }
+.destinations svg:last-child { flex: none; color: var(--muted); transition: transform .21s var(--out) }
+.destinations p { font-size: 15px; padding: 20px 0 }
+@media(hover:hover) {
+  .destinations>:is(a,button):hover { transform: translateY(-2px); border-color: var(--edge); box-shadow: var(--lift) }
+  .destinations>:is(a,button):hover svg:last-child { transform: translate(2px,-2px); color: var(--ink) }
+}
+.destinations>a:active { transform: scale(.98) }
+.preview .portrait { width: 74px; font-size: 23px }
+.preview h3 { font-size: 24px; margin: 15px 0 24px }
+.preview .destinations>:is(div,button) { padding: 12px 17px; gap: 14px; border-radius: 15px }
+.preview .destinations strong { font-size: 15px }
+.preview .destinations small { font-size: 13px }
+.profile-page { background: radial-gradient(ellipse at 50% 5%,var(--line),transparent 45%) var(--paper); min-height: 100svh; padding-bottom: 44px }
+.profile-page header { max-width: 630px; margin: auto; display: flex; justify-content: space-between; padding: 22px 20px; align-items: center; gap: 8px }
+.profile-page .brand { font-size: 16px }
+.profile-page .brand img { width: 24px; height: 24px }
+.profile-page header>div { display: flex; gap: 12px; align-items: center }
+.profile-page main { width: min(456px,100% - 36px); margin: clamp(28px,6svh,80px) auto }
+.profile-page footer { text-align: center }
+
+@media(max-width:350px) {
+  .profile-page header { padding-inline: 14px }
+  .profile-page header>div { gap: 6px }
+}
