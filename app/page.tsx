@@ -8,6 +8,7 @@ import PlatformIcon from "@/components/platform-icon";
 import PlatformPicker from "@/components/platform-picker";
 import { getPlatformById } from "@/lib/platforms";
 import ProfileDemo from "@/components/profile-demo";
+import { PrintedCode, Examples, Contact, Clicks } from "@/components/landing-examples";
 import "./landing.css";
 
 const faq = [
@@ -43,6 +44,8 @@ export default async function Home() {
         <Brand />
         <nav aria-label="Sections">
           <a href="#how">How it works</a>
+          <a href="#examples">Examples</a>
+          <a href="#clicks">Clicks</a>
           <a href="#platforms">Platforms</a>
           <a href="#faq">FAQ</a>
         </nav>
@@ -96,6 +99,10 @@ export default async function Home() {
           <PlatformPicker />
         </section>
         <ProfileDemo />
+        <PrintedCode />
+        <Examples />
+        <Contact />
+        <Clicks />
         <section id="faq" className="site-width faq">
           <h2>Questions</h2>
           <div>
